@@ -28,7 +28,7 @@ Claude Codeで次を実行します。
 /plugin install related-fields@related-fields
 ```
 
-`skills/related-fields`を`~/.claude/skills/`にコピーしても使えます。[Agent Skills](https://agentskills.io)の形式に沿っていますが、Claude Code以外のツールでは試していません。ウェブ検索とページの取得ができる環境に向いています。
+`plugin/skills/related-fields`を`~/.claude/skills/`にコピーしても使えます。[Agent Skills](https://agentskills.io)の形式に沿っていますが、Claude Code以外のツールでは試していません。ウェブ検索とページの取得ができる環境に向いています。
 
 ## 試験の結果
 

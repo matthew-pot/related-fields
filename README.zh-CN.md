@@ -28,7 +28,7 @@
 /plugin install related-fields@related-fields
 ```
 
-也可以把 `skills/related-fields` 复制到 `~/.claude/skills/`。该文件夹遵循 [Agent Skills](https://agentskills.io) 格式，但尚未在 Claude Code 以外的工具中测试。建议在可以搜索和读取网页的环境中使用。
+也可以把 `plugin/skills/related-fields` 复制到 `~/.claude/skills/`。该文件夹遵循 [Agent Skills](https://agentskills.io) 格式，但尚未在 Claude Code 以外的工具中测试。建议在可以搜索和读取网页的环境中使用。
 
 ## 测试结果
 

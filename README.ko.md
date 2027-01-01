@@ -28,7 +28,7 @@ Claude Code에서 다음을 실행합니다.
 /plugin install related-fields@related-fields
 ```
 
-`skills/related-fields`를 `~/.claude/skills/`에 복사해도 됩니다. [Agent Skills](https://agentskills.io) 형식을 따르지만, Claude Code 이외의 도구에서는 테스트하지 않았습니다. 웹 검색과 페이지 가져오기를 쓸 수 있는 환경에 적합합니다.
+`plugin/skills/related-fields`를 `~/.claude/skills/`에 복사해도 됩니다. [Agent Skills](https://agentskills.io) 형식을 따르지만, Claude Code 이외의 도구에서는 테스트하지 않았습니다. 웹 검색과 페이지 가져오기를 쓸 수 있는 환경에 적합합니다.
 
 ## 테스트 결과
 

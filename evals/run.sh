@@ -5,7 +5,7 @@ set -u
 root=$(cd "$(dirname "$0")/.." && pwd); arm=$1; p=$2; rep=$3; model=${4:-claude-sonnet-5-6}
 out="$root/evals/out/$arm"; mkdir -p "$out"; work=$(mktemp -d); cd "$work" || exit 1
 case $p in R*) tools="Skill,Read,WebSearch,WebFetch";; *) tools="Skill,Read,Bash";; esac
-extra=(); [ "$arm" = skill ] && extra=(--plugin-dir "$root")
+extra=(); [ "$arm" = skill ] && extra=(--plugin-dir "$root/plugin")
 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 claude -p "$(cat "$root/evals/prompts/$p.txt")" --model "$model" \
   --setting-sources project --strict-mcp-config --no-session-persistence --tools "$tools" \
   --allowedTools "Skill,Read,WebSearch,WebFetch,Bash(python3:*)" --output-format stream-json --verbose \

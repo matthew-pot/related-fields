@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "related-fields",
-      "source": "./",
+      "source": "./plugin",
       "description": "Find solutions that near and distant fields have already worked out, and check need by need whether they transfer to your problem."
     }
   ]

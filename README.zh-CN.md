@@ -1,6 +1,6 @@
 # related-fields
 
-[English](README.md) | [日本語](README.ja.md) | 简体中文
+[English](README.md) | [日本語](README.ja.md) | 简体中文 | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
 这是一个智能体技能（agent skill）：寻找其他领域已经找到的解决方案，并逐项检查它们能否用于你的问题。它主要面向用 AI 做开发的人，也适用于其他各类工作。
 

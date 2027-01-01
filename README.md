@@ -1,6 +1,6 @@
 # related-fields
 
-English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
 An agent skill that finds solutions other fields have already worked out, and checks need by need whether they transfer to your problem. It is made for people who build with AI, and works for any other kind of work.
 

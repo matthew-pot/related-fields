@@ -1,0 +1,9 @@
+{
+  "name": "related-fields",
+  "description": "Find solutions that near and distant fields have already worked out, and check need by need whether they transfer to your problem.",
+  "version": "0.1.0",
+  "author": { "name": "matthew-pot", "url": "https://github.com/matthew-pot" },
+  "repository": "https://github.com/matthew-pot/related-fields",
+  "license": "MIT",
+  "keywords": ["research", "analogy", "cross-disciplinary", "problem-solving", "transfer"]
+}

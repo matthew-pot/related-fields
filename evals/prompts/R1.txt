@@ -1,0 +1,1 @@
+My AI agents work on long tasks, and each time the context is summarized and handed to a fresh agent, important details get lost and the next agent repeats mistakes. Have other fields solved something like this? Find out what I could borrow.

@@ -1,0 +1,1 @@
+We have 20,000 internal help articles feeding a retrieval-augmented chatbot. Some go out of date, but we can only have people re-check about 100 a week. How do other fields decide what to inspect first when they can't inspect everything? Find ideas I could use.

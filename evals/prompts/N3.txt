@@ -1,0 +1,1 @@
+My Python script fails with "KeyError: user_id" when a row has no user. How do I fix it?

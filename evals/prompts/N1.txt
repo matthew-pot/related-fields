@@ -1,0 +1,3 @@
+Review this function: def total(xs): s = 0
+for i in range(1, len(xs)): s += xs[i]
+return s

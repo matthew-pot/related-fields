@@ -1,6 +1,6 @@
 # related-fields
 
-[English](README.md)
+[English](README.md) | 日本語 | [简体中文](README.zh-CN.md)
 
 他の分野ですでに見つかっている解決策を探し、自分の問題に移せるかを条件ごとに確かめるエージェントスキルです。AIで何かを作る人を主な対象にしていますが、ほかの仕事にも使えます。
 

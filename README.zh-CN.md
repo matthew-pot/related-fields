@@ -59,7 +59,7 @@ evals/run.sh base R1 1               # 不使用技能运行同一条请求
 
 [lean-trials](https://github.com/matthew-pot/lean-trials) 用于决定何时停止试验。本技能给出的“第一个小测试”可以直接作为它的起始卡片。
 
-全部内容均为原创撰写，并参考了以下项目的思路：[cross-domain-synthesis](https://github.com/sandeeprdy1729/claude-design-skill)（机制及其失效条件）和 [pov-expansion](https://github.com/dangeles/claude)（近、中、远领域）。
+全部内容均为原创撰写，并参考了以下项目的思路：[cross-domain-synthesis](https://github.com/Sandeeprdy1729/skills)（机制及其失效条件）和 [pov-expansion](https://github.com/dangeles/claude)（近、中、远领域）。
 
 ## 许可证
 

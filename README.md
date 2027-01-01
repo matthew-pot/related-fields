@@ -59,7 +59,7 @@ evals/run.sh base R1 1               # the same prompt without it
 
 [lean-trials](https://github.com/matthew-pot/lean-trials) decides when to stop a trial. The "first small test" from this skill can become its starting card.
 
-Written from scratch. Ideas that helped: [cross-domain-synthesis](https://github.com/sandeeprdy1729/claude-design-skill) (mechanisms and where they break) and [pov-expansion](https://github.com/dangeles/claude) (near, middle and far fields).
+Written from scratch. Ideas that helped: [cross-domain-synthesis](https://github.com/Sandeeprdy1729/skills) (mechanisms and where they break) and [pov-expansion](https://github.com/dangeles/claude) (near, middle and far fields).
 
 ## License
 

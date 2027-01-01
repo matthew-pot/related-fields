@@ -59,7 +59,7 @@ evals/run.sh base R1 1               # 同じ依頼文をスキルなしで実�
 
 [lean-trials](https://github.com/matthew-pot/lean-trials)は、試行の止めどきを決めるスキルです。このスキルが出す「最初の小さな検証」を、そのまま開始カードにできます。
 
-文章はすべて書き下ろしです。[cross-domain-synthesis](https://github.com/sandeeprdy1729/claude-design-skill)（仕組みと、それが成り立たなくなる条件）と[pov-expansion](https://github.com/dangeles/claude)（近い・中間・遠い分野）の考え方を参考にしました。
+文章はすべて書き下ろしです。[cross-domain-synthesis](https://github.com/Sandeeprdy1729/skills)（仕組みと、それが成り立たなくなる条件）と[pov-expansion](https://github.com/dangeles/claude)（近い・中間・遠い分野）の考え方を参考にしました。
 
 ## ライセンス
 

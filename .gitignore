@@ -1,3 +1,4 @@
 evals/out/
 .DS_Store
 __pycache__/
+evals/run.sh

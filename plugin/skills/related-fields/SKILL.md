@@ -14,11 +14,14 @@ Find solutions that near and distant fields have already worked out, and check w
 1. **Restate the problem without its own jargon.** One sentence: what must be achieved, and what stands in the way. Then list 2-4 constraints that cannot change (time, money, people, physics, what can be observed).
 2. **Pick three fields: one near, one middle, one far.** Near shares your materials or tools. Far shares only the structure of the problem. Add fields only if the user asks for a deep search.
 3. **Search each field in its own vocabulary.** Translate the problem into the words that field uses, then search. Open the best source for each field. Note how the solution works and what it needs in order to work.
-4. **Check each need against the constraints.** Mark each one: holds, fails, or unknown.
-   - All hold: **transfers**
-   - Some unknown, or one fails but can be worked around: **conditional** (name the condition or the workaround)
-   - One fails with no workaround: **does not transfer**
+4. **Check each need against the constraints.** Mark each one: holds, fails, or unknown. Then take the verdict from the table below.
 5. **Write the one-page answer below.**
+
+| Needs | Verdict |
+|---|---|
+| All hold | **transfers** |
+| Some unknown, or one fails but can be worked around | **conditional**, and name the condition or the workaround |
+| One fails with no workaround | **does not transfer** |
 
 If search tools are missing, still do the steps, mark every source "from memory", and say that nothing was looked up.
 
@@ -32,7 +35,7 @@ Write these parts, in this order, and nothing after the last one except one clos
 
 **Best idea to borrow:** one or two sentences.
 
-| Field (near/middle/far) | How it works there | What it needs → here | Verdict | Source |
+| Field (near/middle/far) | How it works there | What it needs, and whether it holds here | Verdict | Source |
 |---|---|---|---|---|
 | ... | ... | need 1: holds; need 2: unknown | conditional: ... | link [extract] |
 
@@ -57,12 +60,7 @@ How an idea works in its home field is a finding and needs a source. How it woul
 
 ## Example of a condition check
 
-Problem: a chatbot must answer before it knows whether a slow fact-check will pass.
-
-- **Idea:** optimistic execution from databases: proceed now, roll back on conflict.
-- **Needs:** (1) conflicts are rare: holds. (2) the action can be undone before anyone relies on it: fails, because the user has already read the answer.
-- **Workaround:** show the answer as provisional until the check finishes.
-- **Verdict:** conditional on users noticing the provisional mark.
+A chatbot must answer before it knows whether a slow fact-check will pass. The idea to borrow is optimistic execution from databases, which proceeds now and rolls back on conflict. It has two needs. Conflicts must be rare, which holds. The action must be undone before anyone relies on it, which fails, because the user has already read the answer. A workaround is to show the answer as provisional until the check finishes. The verdict is conditional on users noticing the provisional mark.
 
 ## Common mistakes
 

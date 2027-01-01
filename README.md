@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
-An agent skill that finds solutions other fields have already worked out, and checks need by need whether they transfer to your problem. It is made for people who build with AI, and works for any other kind of work.
+An agent skill for borrowing solutions from other fields. It finds how near and distant fields have solved problems like yours, and checks whether each idea would really work in your situation. It is made for people who build with AI, and works for any other kind of work.
 
 ## What it does
 
@@ -47,6 +47,7 @@ Without the skill, one of the three answers did no search at all, and another ci
 - Some sources are seen only as search results. They are labelled [snippet]; treat them as leads.
 - The labels are written by the model. Check sources before you quote them.
 - An answer takes about a minute and makes 10 to 20 searches and page fetches.
+- The skill uses Claude's web search and page fetching, so search terms based on your problem are sent to those services. It has no server of its own and stores nothing. Leave out names and confidential details.
 
 ## Development
 
@@ -54,6 +55,8 @@ Without the skill, one of the three answers did no search at all, and another ci
 evals/run.sh skill R1 1              # one prompt with the skill (calls Claude, uses your quota)
 evals/run.sh base R1 1               # the same prompt without it
 ```
+
+The runner script is not kept in this repository, because the plugin directory does not accept scripts. Copy `evals/run.sh` from [lean-trials](https://github.com/matthew-pot/lean-trials) into `evals/` first.
 
 ## Related
 

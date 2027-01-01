@@ -1,6 +1,6 @@
 {
   "name": "related-fields",
-  "description": "Find solutions that near and distant fields have already worked out, and check need by need whether they transfer to your problem.",
+  "description": "Borrow solutions from other fields. Find how near and distant fields have solved problems like yours, and check whether each idea would really work in your situation.",
   "owner": {
     "name": "matthew-pot"
   },
@@ -8,7 +8,7 @@
     {
       "name": "related-fields",
       "source": "./plugin",
-      "description": "Find solutions that near and distant fields have already worked out, and check need by need whether they transfer to your problem."
+      "description": "Borrow solutions from other fields. Find how near and distant fields have solved problems like yours, and check whether each idea would really work in your situation."
     }
   ]
 }
